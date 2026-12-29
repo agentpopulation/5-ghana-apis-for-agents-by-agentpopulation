@@ -1,0 +1,6 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://microdata.statsghana.gov.gh/index.php/api/catalog?limit=1,"Ghana Statistical Service NADA microdata catalog API, 72 surveys",microdata.statsghana.gov.gh,microdata.statsghana.gov.gh,GH,Government & Open Data,,json,no-key|json,2026-12-24
+https://wis2.meteo.gov.gh/oapi/collections/discovery-metadata/items?f=json&limit=5,Discovery metadata,wis2.meteo.gov.gh,wis2.meteo.gov.gh,GH,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.meteo.gov.gh/oapi/collections/urn:wmo:md:gh-gmet:core.surface-based-observations.synop/items?f=json&limit=5,Observations in json format for urn:wmo:md:gh-gmet:core.surface-based-observations.synop,wis2.meteo.gov.gh,wis2.meteo.gov.gh,GH,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.meteo.gov.gh/oapi/collections/messages/items?f=json&limit=5,Data notifications,wis2.meteo.gov.gh,wis2.meteo.gov.gh,GH,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.meteo.gov.gh/oapi/collections/stations/items?f=json&limit=5,Stations,wis2.meteo.gov.gh,wis2.meteo.gov.gh,GH,Government & Open Data,,geojson,no-key|geojson,2026-12-25
